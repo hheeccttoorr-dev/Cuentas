@@ -3,7 +3,7 @@ public class TestCuenta {
     public static void main(String[] args) {
 
         // Cuenta de ahorros: saldo esperado 1030.0
-        CuentaAhorros ahorros = new CuentaAhorros("001", 1000, "Ana", 3);
+        CuentaAhorros ahorros = new CuentaAhorros("001", 900, "Ana", 3);
         ahorros.aplicarInteres();
         ahorros.mostrarInformacion();
 

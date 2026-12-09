@@ -19,6 +19,7 @@ Esa misma cuenta, retirar 400 más
 Cuenta con saldo 100, retirar 150
 
 
+
 Resultado esperado
 
 aplicarInteres()	saldo 1030.0

@@ -9,13 +9,22 @@ Crea la clase Cuenta con los atributos numeroCuenta, saldo y titular, un constru
 Clase de prueba: TestCuenta. Comprueba estos resultados:
 
 Prueba
+
 CuentaAhorros con saldo 1000 e interés 3, tras
+
 CuentaCorriente con saldo 1000 y sobregiro 500, retirar 1200	
+
 Esa misma cuenta, retirar 400 más
+
 Cuenta con saldo 100, retirar 150
 
+
 Resultado esperado
+
 aplicarInteres()	saldo 1030.0
+
 saldo -200.0
+
 se rechaza (llegaría a -600)
+
 IllegalArgumentException

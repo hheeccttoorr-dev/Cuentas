@@ -8,7 +8,7 @@ Crea la clase Cuenta con los atributos numeroCuenta, saldo y titular, un constru
 
 Clase de prueba: TestCuenta. Comprueba estos resultados:
 
-Prueba
+Prueba:
 
 CuentaAhorros con saldo 1000 e interés 3, tras
 
@@ -19,8 +19,7 @@ Esa misma cuenta, retirar 400 más
 Cuenta con saldo 100, retirar 150
 
 
-
-Resultado esperado
+Resultado esperado:
 
 aplicarInteres()	saldo 1030.0
 
